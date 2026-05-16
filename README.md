@@ -1,0 +1,1 @@
+# Generalized-Entropy-with-Singular-Behavior
